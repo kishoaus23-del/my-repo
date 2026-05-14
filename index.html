@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-gradient-to-r from-purple-600 via-purple-500 to-purple-300 flex items-center justify-center p-4">
+    <main class="w-full max-w-md overflow-hidden bg-white shadow-[0_35px_60px_-15px_rgba(0,0,0,0.35)]">
+        <div class="relative h-56 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop');">
+            <div class="absolute inset-0 bg-slate-950/45"></div>
+            <div class="absolute inset-x-0 bottom-0 px-6 pb-6 text-white">
+                <p class="text-base leading-7">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae consequuntur ducimus alias voluptatibus veniam, minima iste. Harum fugit nam enim!
+                </p>
+            </div>
+        </div>
+
+        <div class="px-8 py-9">
+            <h1 class="text-4xl font-extrabold text-slate-950 mb-2">Register</h1>
+            <p class="mb-8 text-base text-slate-600">Create your account. It's free.</p>
+
+            <form class="space-y-4">
+                <input type="text" placeholder="First Name" class="w-full  bg-slate-200 px-4 py-3 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <input type="text" placeholder="Last Name" class="w-full  bg-slate-200 px-4 py-3 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <input type="email" placeholder="Email" class="w-full  bg-slate-200 px-4 py-3 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <input type="password" placeholder="Password" class="w-full  bg-slate-200 px-4 py-3 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <input type="password" placeholder="Confirm Password" class="w-full  bg-slate-200 px-4 py-3 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+
+                <label class="flex items-start gap-3 text-slate-800">
+                    <input type="checkbox" class="mt-1 h-5 w-5 rounded border-gray-300 text-purple-600 focus:ring-purple-500" />
+                    <span class="text-sm"><span class="font-semibold">I accept</span> the terms and condition policy.</span>
+                </label>
+
+                <button type="submit" class="mt-4 w-full  bg-gradient-to-r from-purple-600 to-purple-700 px-5 py-3 text-base font-bold text-white shadow-lg transition hover:opacity-95">
+                    Register Now
+                </button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
